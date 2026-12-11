@@ -1,0 +1,25 @@
+OBJECT APPEARANCE (how the objects of these scenes look and how to tell look-alikes apart):
+- alphabet soup: blue/yellow cylindrical can with alphabet-soup text; the other can (red/green, tomato graphics) is tomato sauce. SAM3 brand nouns are unreliable for cans (both prompts return the same can): decide by label colour.
+- tomato sauce: red/green cylindrical can with tomato graphics; not the orange ketchup bottle (word "tomato"), not the blue/yellow alphabet-soup can.
+- ketchup: tall orange/red bottle with "Tomato Ketchup" front label and gray cap; not the lower orange BBQ-sauce bottle, not the green-capped salad dressing.
+- bbq sauce: narrow brown/orange bottle with a yellow/red "BBQ Sauce" label and star.
+- salad dressing: bottle with dark green cap/body and a white ranch / salad-dressing label; not ketchup or BBQ sauce.
+- milk: red-white "Dairy Fresh Milk" carton.
+- butter: red/yellow rectangular "Farm Fresh Butter" box; same shape as cream cheese, the label colour separates them.
+- cream cheese: small blue/white rectangular box with readable "Cream Cheese" label; reject the red/yellow butter box next to it.
+- chocolate pudding: small brown rectangular box with "Chocolate Pudding" text; same geometry as butter, label decides.
+- orange juice: orange-juice carton.
+- basket: woven rectangular wicker basket with a white cloth liner; the target is the open liner / cavity, the mask centroid is rim-biased.
+- black bowl: black/white patterned bowl with a yellow rim; the scene has two identical ones, so the target is chosen only by its relation (on the cookie box / on the stove / on the cabinet top / in the drawer / next to the ramekin / between the plate and the ramekin) in the agentview; never let the wrist re-identify which bowl.
+- plate: white ceramic disc with red concentric rim rings; in depth it is confused with the gray stove burner disc, classify by colour first.
+- cookie box: red/white (red-orange-yellow) rectangular box with readable COOKIES label.
+- ramekin: small gray/silver glazed cup-like dish.
+- stove: white/gray rectangular metal fixture with a gray spiral (concentric-ring) coil burner and a black upright control knob just behind / above the burner; the burner is confused with plates; the knob is confused with the moka pot's lid knob.
+- cabinet / drawers: dark wooden cabinet with gray/silver horizontal drawer handles (top / middle / bottom = vertical order of the handles); an open drawer's cavity is the white floor bounded by the black sidewalls; the cabinet top is the dark horizontal surface.
+- wine bottle: tall dark green bottle with a tan cork and cream label.
+- wooden rack: tan slatted wooden rack beside the cabinet; "on the rack" = its upper / top slat, not the lower red board.
+- microwave: black appliance; the opening is the dark cavity, identify it in colour not depth.
+- moka pot: silver metal pot with a black side handle and a small lid knob; with two identical pots, "left" / "right" is ROBOT-egocentric: robot-left = +y = image-RIGHT.
+- frying pan: black frying pan with a long straight black handle; not the moka pot's curved handle.
+- mugs: "yellow and white mug" = bicolour yellow/white tapered mug with a yellow handle; "white mug" = plain textured porcelain-white mug (not the red patterned mug).
+- "left plate" / "right plate": the side in the agentview image. Left plate = the plate on the image-LEFT, right plate = the plate on the image-RIGHT.

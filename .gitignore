@@ -1,0 +1,11 @@
+chunkact.env
+*.env
+.venv/
+rpent/
+deps/
+runs/
+logs/
+.libero_config/
+__pycache__/
+*.pyc
+.DS_Store
